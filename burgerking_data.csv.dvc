@@ -1,0 +1,5 @@
+outs:
+- md5: 2a6ab13d55beef8da0134d67877fb35e
+  size: 79048
+  hash: md5
+  path: burgerking_data.csv
