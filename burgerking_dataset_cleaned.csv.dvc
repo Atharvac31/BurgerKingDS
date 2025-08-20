@@ -1,0 +1,5 @@
+outs:
+- md5: 3ae483322ee7e9be4cf8919b537b21d4
+  size: 75764
+  hash: md5
+  path: burgerking_dataset_cleaned.csv
